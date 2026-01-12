@@ -1,0 +1,22 @@
+.bird {
+  position: absolute;
+  width: 60px;
+  transition: transform 0.1s linear;
+}
+
+.crosshair {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #00ff88;
+  border-radius: 50%;
+  box-shadow: 0 0 15px #00ff88;
+  pointer-events: none;
+}
+
+.score {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 24px;
+}

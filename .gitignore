@@ -1,0 +1,18 @@
+# Virtual environments
+env/
+venv/
+ai_services/env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large binaries
+*.dll
+*.pyd
+*.so
+
+# Models / data
+*.pt
+*.onnx
+*.h5
